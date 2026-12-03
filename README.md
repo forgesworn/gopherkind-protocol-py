@@ -5,6 +5,8 @@ grammar (Nostr kind `31436`). It validates document metadata and exact paths,
 parses kindmaps, applies NIP-01 replacement ordering before document validation
 and NIP-40 expiry, and renders RFC 1436 type `0` wire bodies.
 
+**Needs:** Python 3.11+, standard library only. No network, no account, no Nostr key, no money; the consuming client verifies event signatures.
+
 This was implemented from `SPEC.md` and the language-neutral fixture published
 by [forgesworn/gopherkind](https://github.com/forgesworn/gopherkind). It does
 not import, copy or mechanically translate that repository's TypeScript
